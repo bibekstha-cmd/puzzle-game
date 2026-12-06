@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run WordQuest",
+            "request": "launch",
+            "mainClass": "com.wordquest.Main",
+            "projectName": "Puzzel_game",
+            "classPaths": [
+                "${workspaceFolder}/bin",
+                "${workspaceFolder}/out",
+                "${workspaceFolder}/lib/sqlite-jdbc.jar"
+            ]
+        }
+    ]
+}
